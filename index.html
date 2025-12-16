@@ -1,0 +1,109 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>🗿 WAIFU VOICE CHANGER PRO</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+</head>
+<body>
+    <div class="container">
+        <!-- HEADER -->
+        <div class="header">
+            <h1><i class="fas fa-headphones"></i> WAIFU VOICE CHANGER PRO</h1>
+            <p class="subtitle">Rekam suara lu atau ketik teks → jadi suara cewek anime!</p>
+        </div>
+
+        <!-- MODE SELECTOR -->
+        <div class="mode-selector">
+            <button class="mode-btn active" id="modeMic">
+                <i class="fas fa-microphone"></i> REKAM MIC
+            </button>
+            <button class="mode-btn" id="modeTTS">
+                <i class="fas fa-keyboard"></i> TEXT-TO-SPEECH
+            </button>
+        </div>
+
+        <!-- MIC MODE -->
+        <div class="panel active" id="panelMic">
+            <div class="control-group">
+                <button class="btn-record" id="recordBtn">
+                    <i class="fas fa-circle"></i> REKAM SUARA
+                </button>
+                <button class="btn-stop" id="stopBtn" disabled>
+                    <i class="fas fa-stop"></i> STOP
+                </button>
+            </div>
+            <div class="audio-preview">
+                <audio id="audioPreview" controls></audio>
+            </div>
+        </div>
+
+        <!-- TTS MODE -->
+        <div class="panel" id="panelTTS">
+            <div class="tts-input">
+                <textarea id="textInput" placeholder="Ketik teks di sini... Contoh: Nyaa~ kawaii desu ne! 💕">Halo, aku waifu anime~</textarea>
+                <button class="btn-generate" id="generateBtn">
+                    <i class="fas fa-magic"></i> GENERATE SUARA
+                </button>
+            </div>
+        </div>
+
+        <!-- CHARACTER SELECTOR -->
+        <div class="character-selector">
+            <h3><i class="fas fa-user-circle"></i> PILIH KARAKTER:</h3>
+            <div class="char-grid">
+                <div class="char-card active" data-voice="tsundere">
+                    <div class="char-icon">😤</div>
+                    <div class="char-name">TSUNDERE</div>
+                </div>
+                <div class="char-card" data-voice="kawaii">
+                    <div class="char-icon">🌸</div>
+                    <div class="char-name">KAWAII</div>
+                </div>
+                <div class="char-card" data-voice="yandere">
+                    <div class="char-icon">🔪</div>
+                    <div class="char-name">YANDERE</div>
+                </div>
+                <div class="char-card" data-voice="oneesan">
+                    <div class="char-icon">👩‍🦳</div>
+                    <div class="char-name">ONEESAN</div>
+                </div>
+            </div>
+        </div>
+
+        <!-- PITCH CONTROL -->
+        <div class="control-slider">
+            <label><i class="fas fa-sliders-h"></i> PITCH: <span id="pitchValue">1.8</span>x</label>
+            <input type="range" id="pitchSlider" min="0.5" max="3.0" step="0.1" value="1.8">
+        </div>
+
+        <!-- PLAYBACK -->
+        <div class="playback-controls">
+            <button class="btn-play" id="playBtn">
+                <i class="fas fa-play"></i> PLAY SUARA WAIFU
+            </button>
+            <button class="btn-download" id="downloadBtn">
+                <i class="fas fa-download"></i> DOWNLOAD
+            </button>
+        </div>
+
+        <!-- STATUS -->
+        <div class="status-box" id="statusBox">
+            <i class="fas fa-info-circle"></i>
+            <span id="statusText">Pilih mode dan tekan tombol rekam/generate!</span>
+        </div>
+
+        <!-- CREDITS -->
+        <div class="credits">
+            <p>Made with <i class="fas fa-heart" style="color:#ff4757;"></i> by Sovereign Langz Emperor</p>
+            <p class="warning"><i class="fas fa-exclamation-triangle"></i> Hanya untuk hiburan! Bikin temen birahi tanggung sendiri ya~</p>
+        </div>
+    </div>
+
+    <!-- SCRIPTS -->
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/recorderjs/0.1.0/recorder.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>
